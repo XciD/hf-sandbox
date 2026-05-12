@@ -10,7 +10,6 @@ requires-python = ">=3.10"
 dependencies = [
     "huggingface_hub>=1.5",
     "httpx",
-    "dnspython",
 ]
 
 [project.optional-dependencies]
